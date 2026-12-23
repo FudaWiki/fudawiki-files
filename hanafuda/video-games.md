@@ -2,7 +2,7 @@
 title: List of Hanafuda Video Games
 description: 
 published: true
-date: 2026-03-22T02:43:27.941Z
+date: 2026-12-23T06:35:55.951Z
 tags: lists, hanafuda video games
 editor: markdown
 dateCreated: 2022-04-01T17:56:54.442Z
@@ -361,6 +361,7 @@ A series of home computers by Commodore, 1985-1994. ([Wikipedia](https://en.wiki
 * [Battle Hanafuda](/en/hanafuda/video-games/steam/battle-hanafuda) <sub>[English] [multiplayer] -- [Koi-Koi]</sub>
 ## Mac OS X
 * [Battle Hanafuda](/en/hanafuda/video-games/steam/battle-hanafuda) <sub>[English] [multiplayer] -- [Koi-Koi]</sub>
+* [Hanafuda Solitaire (<span lang='ja'>ソリティア花札</span>)](/en/hanafuda/video-games/multiplatform/hanafuda-solitaire) <sub>[English] [multilingual] -- [solitaire]</sub>
 * [Koi-Koi Japan (<span lang='ja'>こいこい花札</span>)](/en/hanafuda/video-games/steam/koi-koi-japan) <sub>[English] [multiplayer] -- [Koi-Koi] [Hana-Awase]</sub>
 * [Koi-Koi Komachi Pure International (<span lang='ja'>恋々小町Pure</span>)](/en/hanafuda/video-games/mac-os-x/koi-koi-komachi-pure-international)
 * [Koi-Koi Komachi X International (<span lang='ja'>恋々小町Ｘ</span>)](/en/hanafuda/video-games/mac-os-x/koi-koi-komachi-x-international)
@@ -445,6 +446,7 @@ A series of home computers by Commodore, 1985-1994. ([Wikipedia](https://en.wiki
 PC gaming platform. ([Wikipedia](https://en.wikipedia.org/wiki/Steam_(service)))
 * [Battle Hanafuda](/en/hanafuda/video-games/steam/battle-hanafuda) <sub>[English] [multiplayer] -- [Koi-Koi]</sub>
 * [Hanafuda no Tora (<span lang='ja'>花札の虎</span>)](/en/hanafuda/video-games/multiplatform/hanafuda-no-tora) <sub>[deckbuilding]</sub>
+* [Hanafuda Solitaire (<span lang='ja'>ソリティア花札</span>)](/en/hanafuda/video-games/multiplatform/hanafuda-solitaire) <sub>[English] [multilingual] -- [solitaire]</sub>
 * [hololive Holo's Hanafuda (<span lang='ja'>ホロの花札</span>)](/en/hanafuda/video-games/multiplatform/hololive-holos-hanafuda) <sub>[English] [multiplayer] [multilingual] -- [original] [Koi-Koi] [Hana-Awase] [Oicho-Kabu]</sub>
 * [Koi-Koi Japan (<span lang='ja'>こいこい花札</span>)](/en/hanafuda/video-games/steam/koi-koi-japan) <sub>[English] [multiplayer] [multilingual] -- [Koi-Koi] [Hana-Awase]</sub>
   * Spinoff: <!-- Official English title, do not convert to Hepburn -->[Bishoujo Battle Hanafuda Koi-Koi (<span lang='ja'>りっく☆じあ～す 花札こいこい</span>)](/en/hanafuda/video-games/steam/bishoujo-battle-hanafuda-koi-koi) <sub>[English] [multiplayer] [multilingual] -- [Koi-Koi]</sub>
@@ -562,6 +564,7 @@ A series of home computers by Sharp Corporation, 1987-1993. ([Wikipedia](https:/
 * [Hanafuda Koi-Koi Dojo](/en/hanafuda/video-games/android/hanafuda-koi-koi-dojo) <sub>[English] [multiplayer] [free] [multilingual] -- [Koi-Koi]</sub>
 * [Hanafuda Miyabi (<span lang='ja'>花札MIYABI</span>)](/en/hanafuda/video-games/android-ios/hanafuda-miyabi) <sub>[free] -- [Koi-Koi]</sub>
   * Multiplayer version: [Hanafuda Online (<span lang='ja'>花札Online</span>)](/en/hanafuda/video-games/android-ios/hanafuda-online) <sub>[multiplayer] [free] -- [Koi-Koi]</sub>
+* [Hanafuda Solitaire (<span lang='ja'>ソリティア花札</span>)](/en/hanafuda/video-games/multiplatform/hanafuda-solitaire) <sub>[English] [multilingual] -- [solitaire]</sub>
 * [Hanafuda Yaku-Narabe](/en/hanafuda/video-games/android-ios/hanafuda-yaku-narabe) <sub>[free] -- [solitaire]</sub>
 ---
 * (no longer available) [Hanafuda Usagi 2 (<span lang='ja'>花札 うさぎ ２</span>)](/en/hanafuda/video-games/android/rabbits-hanafuda-2)
@@ -577,6 +580,7 @@ A series of PDAs by Casio
 * [Hanafuda Koi-Koi Collection (<span lang='ja'>花札こいこいコレクション</span>)](/en/hanafuda/video-games/android-ios/hanafuda-koi-koi-collection) <sub>[English] [free] -- [Koi-Koi]</sub>
 * [Hanafuda Miyabi (<span lang='ja'>花札MIYABI</span>)](/en/hanafuda/video-games/android-ios/hanafuda-miyabi) <sub>[free] -- [Koi-Koi]</sub>
   * Multiplayer version: [Hanafuda Online (<span lang='ja'>花札Online</span>)](/en/hanafuda/video-games/android-ios/hanafuda-online) <sub>[multiplayer] [free] -- [Koi-Koi]</sub>
+* [Hanafuda Solitaire (<span lang='ja'>ソリティア花札</span>)](/en/hanafuda/video-games/multiplatform/hanafuda-solitaire) <sub>[English] [multilingual] -- [solitaire]</sub>
 * [Hanafuda Yaku-Narabe](/en/hanafuda/video-games/android-ios/hanafuda-yaku-narabe) <sub>[free] -- [solitaire]</sub>
 * [Kiki's Koi-Koi](/en/hanafuda/video-games/ios/kikis-koi-koi) <sub>[English] [pass-and-play] -- [Koi-Koi]</sub>
 ---
@@ -624,6 +628,7 @@ All of these are [free].
   * Different version: [Koi-Koi Hanafuda Battle (<span lang='ja'>こいこい花札バトル</span>)](/en/hanafuda/video-games/web/koi-koi-hanafuda-battle) <sub>[Koi-Koi]</sub>
 * [Hanafuda Legends](/en/hanafuda/video-games/web/hanafuda-legends) <sub>[English] [multiplayer] -- [Koi-Koi]</sub>
 * [Hanafuda.Online](/en/hanafuda/video-games/web/hanafuda-online) <sub>[English] [multiplayer] -- [Koi-Koi]</sub>
+* [Hanafuda Solitaire (<span lang='ja'>ソリティア花札</span>)](/en/hanafuda/video-games/multiplatform/hanafuda-solitaire) (demo) <sub>[English] [multilingual] -- [solitaire]</sub>
 * [Koi-Koi (<span lang='ja'>こいこい \~koikoi\~</span>) by MasunakaSoft](/en/hanafuda/video-games/web/koi-koi) <sub>[multiplayer] -- [Koi-Koi]</sub>
 * [Koi-Koi by Otakode](/en/hanafuda/video-games/web/otakode) <sub>[English] -- [Koi-Koi]</sub>
 * [NewHanafuda.art](/en/hanafuda/video-games/web/newhanafuda-art) <sub>[English] [multilingual] -- [Koi-Koi]</sub>
