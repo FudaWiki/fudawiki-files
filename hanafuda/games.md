@@ -2,7 +2,7 @@
 title: List of Hanafuda Games
 description: A list of known hanafuda games, both traditional and modern.
 published: true
-date: 2026-06-09T06:36:52.402Z
+date: 2026-12-23T06:36:31.627Z
 tags: hanafuda games, lists
 editor: markdown
 dateCreated: 2022-04-01T17:56:06.104Z
@@ -308,6 +308,13 @@ Japanese tabletop game company specializing in fast-paced modern takes on classi
 |Game|Players|Family|
 |:---|:---:|---:|
 |[Shichi-shichi-bana (77 flowers)](/en/newgames/shichi-shichi-bana)|4 per round|Fishing|
+## TKG
+Independent Japanese video game developer
+
+|Game|Players|Family|
+|:---|:---:|---:|
+|[Hanafuda Solitaire](/en/hanafuda/video-games/multiplatform/hanafuda-solitaire)|1|Solitaire|
+
 ## Ume Channel
 |Game|Players|Family|
 |:---|:---:|---:|
