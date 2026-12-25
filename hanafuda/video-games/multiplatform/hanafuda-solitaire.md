@@ -2,11 +2,13 @@
 title: Hanafuda Solitaire
 description: multiplatform solitaire video game
 published: true
-date: 2026-12-23T06:35:10.112Z
+date: 2026-12-25T01:34:42.353Z
 tags: hanafuda video games, video game - steam, video game - windows, video game - macintosh, video game - web, video game - android, video game - ios
 editor: markdown
 dateCreated: 2026-12-23T06:35:10.112Z
 ---
+
+![Hanafuda Solitaire logo](https://www.tkgsoft.com/img/logo-en.webp =320x)
 
 _Hanafuda Solitaire_ (<span lang='ja'>ソリティア花札</span>) is a hanafuda solitaire video game for Windows and macOS (on Steam), iOS and Android. It is developed by TKG, an independent Japanese developer, and published in 2026. A free demo can be played in a web browser.
 
@@ -20,6 +22,9 @@ The interface is available in English, Japanese, Simplified Chinese, Traditional
 
 All 48 cards are dealt face up into 6 columns of 8 cards. There is no draw pile and no hand. Only the top card of each column is available.
 
+![Initial layout](https://www.tkgsoft.com/img/shot-en-01-board.webp =380x)
+*The initial layout: 6 columns of 8 cards, all face up.*
+
 ## Capturing and moving cards
 
 * **Capture**: when the top cards of two columns are of the same suit, the player can remove both from the game.
@@ -29,6 +34,9 @@ All 48 cards are dealt face up into 6 columns of 8 cards. There is no draw pile 
 ## Scoring yaku
 
 A yaku is scored automatically at the moment all of its cards are the top cards of columns at the same time. The cards stay in play. Each yaku can be scored once per game.
+
+![Boar-Deer-Butterflies being scored](https://www.tkgsoft.com/img/shot-en-04-yaku.webp =380x)
+*Boar-Deer-Butterflies is scored when all three cards are the top cards of their columns.*
 
 ## Goal
 
