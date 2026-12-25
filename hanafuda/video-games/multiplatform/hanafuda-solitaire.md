@@ -2,7 +2,7 @@
 title: Hanafuda Solitaire
 description: multiplatform solitaire video game
 published: true
-date: 2026-12-25T01:34:42.353Z
+date: 2026-12-25T01:39:56.595Z
 tags: hanafuda video games, video game - steam, video game - windows, video game - macintosh, video game - web, video game - android, video game - ios
 editor: markdown
 dateCreated: 2026-12-23T06:35:10.112Z
@@ -65,3 +65,7 @@ The Bright-only yaku are mutually exclusive: only the highest one counts.
 * [Google Play store](https://play.google.com/store/apps/details?id=com.tkgsoft.hanafuda)
 * [Web browser demo](https://hanafuda.tkgsoft.com/en/)
 * [Developer website](https://www.tkgsoft.com/en/)
+
+---
+
+Hanafuda card artwork in the screenshots by Louie Mantia, traditional colors version by <span lang='ja'>すけじょ</span> (Wikimedia Commons), licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
