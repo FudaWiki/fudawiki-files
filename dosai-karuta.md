@@ -2,7 +2,7 @@
 title: Dōsai Karuta
 description: A proverb-matching karuta turned into a gambling game similar to Bingo.
 published: true
-date: 2027-01-01T15:45:43.296Z
+date: 2027-01-01T17:07:38.817Z
 tags: 
 editor: markdown
 dateCreated: 2022-11-06T08:58:08.883Z
@@ -62,10 +62,10 @@ UNDER CONSTRUCTION
 |13|**闇に**鉄砲|**Yami ni** teppō|A gun **in the dark**|A close-up of the string of a matchlock rifle|15 mon|Doing something haphazardly|
 |14|**腐っても**鯛|**Kusattemo** tai|A sea bream, **even when rotten**|A red sea bream fish|8 mon|Something or someone that doesn’t lose value or respect even when aged or withered|
 |15|**人は一代**名は末代|**Hito wa ichidai** na wa matsudai|A person lives for a lifetime, but their name lasts forever|A samurai in full gear|5 mon|A person’s reputation persists even after their death.|
-|16|**大名の**火に配る|**Daimyō no** hi ni kubaru|Adding firewood to the fire **of the Daimyo (great lord)**|A man throwing a log of wood with his left hand|4 mon|Getting involved in something that is too large to control|
-|17|-|-|-|-|- mon|-|
-|18|-|-|-|-|- mon|-|
-|19|-|-|-|-|- mon|-|
+|16|**大名の**火に配る|**Daimyō no** hi ni kubaru|Adding firewood to the fire **of the *Daimyo* (great lord)**|A man (possibly a *Daimyo*) throwing a log of wood with his left hand|4 mon|*unknown*|
+|17|**信あれば**徳あり|**Shin areba** toku ari|**If there is faith**, there is virtue|Close-up of a *torii* gate|6 mon|People who are devout are blessed by the gods.|
+|18|**縁の下の**舞|**En no shita no** mai|A dance **under the floorboards**|A *bugaku* court dancer wearing a *torikabuto*|4 mon|Working hard behind the scenes where nobody could know or recognize the hard work|
+|19|**歌人は**居ながら名所を知る|**Kajin wa** inagara meisho o shiru|**A poet** knows famous places without ever leaving home.|A classical court poet holding a poem slip|13 mon|One can learn about famous places without having to visit them by reading about them in poetry and literary references.|
 |20|-|-|-|-|- mon|-|
 |21|-|-|-|-|- mon|-|
 |22|-|-|-|-|- mon|-|
