@@ -2,7 +2,7 @@
 title: Dōsai Karuta
 description: A proverb-matching karuta turned into a gambling game similar to Bingo.
 published: true
-date: 2022-12-14T08:10:18.541Z
+date: 2027-01-01T14:23:06.793Z
 tags: 
 editor: markdown
 dateCreated: 2022-11-06T08:58:08.883Z
@@ -11,7 +11,7 @@ dateCreated: 2022-11-06T08:58:08.883Z
 > **This article is INCOMPLETE. You can help by expanding it.**
 {.is-warning}
 
-Dōsai Karuta [道才かるた or 道斎かるた] was a type of [Tatoe-awase Karuta](/en/tatoe-awase-karuta) (Proverb-matching [Karuta](/en/karuta)) in similar vein to [Iroha Karuta](/en/iroha). It was popular in the Kyoto and Osaka areas of Japan during the Edo period.
+Dōsai Karuta [道才かるた or 道斎かるた] was a type of [Tatoe-awase Karuta](/en/tatoe-awase-karuta) (Proverb-matching [Karuta](/en/karuta)) in similar vein to [Iroha Karuta](/en/iroha). It was popular in the Kinki region of Japan from the late Edo period through the Meiji and Taisho eras, but has since fallen out of use and by the Showa era it has survived only in parts of Kyoto and Osaka.
 
 The name comes from the proverb, *kore ni kori yo dousaibo* [これに懲りよ道才坊, "Do learn a lesson this time, Dousaibo"].
 
@@ -19,7 +19,7 @@ It was thought to be originally designed to be played by children as an educatio
 
 
 # The Cards
-Just like Iroha Karuta, the set is divided into two types of cards: Yomifuda (読み札, “reading cards”) and Torifuda (取り札, “grabbing cards”).
+Just like Iroha Karuta, the set is divided into two types of cards: Yomifuda (読み札, “reading cards”) and Torifuda (取り札, “grabbing cards”). These cards are typically about the size of cards in [hanafuda](/en/hanafuda).
 
 Each **Yomifuda** contains a proverb, sometimes only a part of it.
 
@@ -31,7 +31,84 @@ Depending on the time period and the manufacturer, a set of Dōsai Karuta may co
 
 In total, there are 113 parables known to have been used in all known Dōsai Karuta sets, but in each set, only a part of that number is used.
 
-For example, the Matsui Tengudo version contained only 62 proverbs. The set contains 62 Yomifuda with black backs, 62 Torifuda with red backs, 6 black-backed cards each with the number 1 to 6 marked on them in similar fashion to Harifuda in [Tehonbiki](/en/tehonbiki), 6 red-backed cards each with the number 1 to 6 marked similarly to the black-backed ones, 2 black-backed blank cards and 2 red-backed blank cards. In total, the entire set contains 140 cards.
+For example, the Yamashiroya version from 1894 contained only 62 proverbs. The set contains 62 Yomifuda with black backs, and 62 Torifuda with red backs. In addition, 6 black-backed blank cards and 6 red-backed blank cards were supplied, and are typically marked by the gambling den with the numbers 1 to 6. In total, the entire set contains 136 cards.
+
+The Kyoto Matsui Tengudo version that copied this version after Yamashiroya closed in 1989 also has 62 Yomifuda with black backs, and 62 Torifuda with red backs. 6 black-backed cards each with the number 1 to 6 marked on them in similar fashion to Harifuda in [Tehonbiki](/en/tehonbiki), 6 red-backed cards each with the number 1 to 6 marked similarly to the black-backed ones, 2 black-backed blank cards and 2 red-backed blank cards were supplied. In total, the entire set contains 140 cards.
+
+# The Proverbs
+UNDER CONSTRUCTION
+
+## Yamashiroya / Kyoto Matsui Tengudo version
+> Parts of the proverb that appear on the yomifuda are **written in bold.**
+{.is-info}
+
+> The points printed on the Torifuda are not the same points used in the current rules of the game.
+{.is-warning}
+
+|No.|Kanji|Romaji|English|Torifuda<br>Illustration|Torifuda<br>Score|Meaning of Proverb|
+|:---|:---:|:---:|:---:|:---:|:---:|:---:|
+|1|**大仏の柱を**蟻がせせる|**Daibutsu no hashira o** ari ga seseru|An ant gnawing **on a pillar of Daibutsu**|The rectangular hole of the pillar in Todaiji Temple in Nara, Japan|4 bun|An incapable/powerless person sent to work on a great task, to no effect|
+|2|**朝日に**霜|**Asahi ni** shimo|Frost **in the morning sun**|A red sun with rays|12 bun|Something that disappears easily|
+|3|**弘法も**筆の誤り|**Kōbō mo** fude no ayamari|**Even Kōbō** slips his brush.|Two brushes, fat and thin|5 bun|Even highly-skilled people make mistakes.|
+|4|**抜かん太刀の**高名|**Nukan tachi no** kōmei|Fame **of the unsheathed sword**|A sword inside a sheath|5 bun|A person with great abilities but does not flaunt it gains the respect of others.|
+|5|**膝頭で**唐へ行く|**Hizagashira de** Tō e iku|Going to China **by crawling on your knees**|A mountain|8 bun|A task that is done very inefficiently seemingly doesn't progress.|
+|6|**得手に**帆をあぐる|**Ete ni** ho o aguru|Raising the sails **to your strength**|A sailboat|4 bun|Seizing the right opportunity to showcase one's strength/expertise|
+|7|**すっぽんと**お月様|**Suppon to** otsukisama|**A softshell turtle and** the Moon|Red moon with red clouds|5 bun|Two vastly different things, despite having a similarity with each other|
+|8|**二階から**目薬|**Nikai kara** megusuri|Eyedrops **from the 2nd floor**|A yellow circle hanging on a string, marked with two eyes and くすり (*kusuri*, 'medicine')|2 bun|An indirect and/or ineffective way of doing something|
+|9|**仏の顔も**三度|**Hotoke no kao mo** sando|**Even Buddha’s face** is limited to 3 times|Golden face of Buddha.|5 bun|Even the most patient person will get mad after being wronged 3 times.|
+|10|**是に懲りよ**道才坊|**Kore ni kori yo** Dōsaibō|**Learn your lesson**, Dosaibo|A cheeky boy wiping his bald head with his right hand|20 bun|Learn from your mistake, and never repeat it again.|
+|11|**鰯の頭も**信心から|**Iwashi no atama mo** shinjin kara|**Even a sardine’s head** can be an object of faith.|A sardine’s head with red rays|2 bun|Even an insignificant object/ritual can become sacred if you believe.|
+|12|-|-|-|-|- bun|-|
+|13|-|-|-|-|- bun|-|
+|14|-|-|-|-|- bun|-|
+|15|-|-|-|-|- bun|-|
+|16|-|-|-|-|- bun|-|
+|17|-|-|-|-|- bun|-|
+|18|-|-|-|-|- bun|-|
+|19|-|-|-|-|- bun|-|
+|20|-|-|-|-|- bun|-|
+|21|-|-|-|-|- bun|-|
+|22|-|-|-|-|- bun|-|
+|23|-|-|-|-|- bun|-|
+|24|-|-|-|-|- bun|-|
+|25|-|-|-|-|- bun|-|
+|26|-|-|-|-|- bun|-|
+|27|-|-|-|-|- bun|-|
+|28|-|-|-|-|- bun|-|
+|29|-|-|-|-|- bun|-|
+|30|-|-|-|-|- bun|-|
+|31|-|-|-|-|- bun|-|
+|32|-|-|-|-|- bun|-|
+|33|-|-|-|-|- bun|-|
+|34|-|-|-|-|- bun|-|
+|35|-|-|-|-|- bun|-|
+|36|-|-|-|-|- bun|-|
+|37|-|-|-|-|- bun|-|
+|38|-|-|-|-|- bun|-|
+|39|-|-|-|-|- bun|-|
+|40|-|-|-|-|- bun|-|
+|41|-|-|-|-|- bun|-|
+|42|-|-|-|-|- bun|-|
+|43|-|-|-|-|- bun|-|
+|44|-|-|-|-|- bun|-|
+|45|-|-|-|-|- bun|-|
+|46|-|-|-|-|- bun|-|
+|47|-|-|-|-|- bun|-|
+|48|-|-|-|-|- bun|-|
+|49|-|-|-|-|- bun|-|
+|50|-|-|-|-|- bun|-|
+|51|-|-|-|-|- bun|-|
+|52|-|-|-|-|- bun|-|
+|53|-|-|-|-|- bun|-|
+|54|-|-|-|-|- bun|-|
+|55|-|-|-|-|- bun|-|
+|56|-|-|-|-|- bun|-|
+|57|-|-|-|-|- bun|-|
+|58|-|-|-|-|- bun|-|
+|59|-|-|-|-|- bun|-|
+|60|-|-|-|-|- bun|-|
+|61|-|-|-|-|- bun|-|
+|62|-|-|-|-|- bun|-|
 
 # The Game
 ## Setup
