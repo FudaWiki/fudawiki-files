@@ -2,7 +2,7 @@
 title: List of Manufacturers
 description: A list of known producers of hanafuda
 published: true
-date: 2025-12-12T04:02:15.114Z
+date: 2027-01-01T14:03:35.404Z
 tags: lists, hanafuda manufacturers
 editor: markdown
 dateCreated: 2022-04-01T17:56:17.897Z
@@ -55,7 +55,7 @@ This is a list of known producers of hanafuda in Japan, arranged alphabetically,
 | Tsurutaya (鶴田屋)|Roof "十" (ヤマ十 *yamato*)</br>Stylized crane with open wings in a circle|Yamagata|late 19th century (as "Tsuruta Hisataro" (鶴田久太郎))</br>1925 (as "Tsurutaya")|Closed in 1977|Founded By Hisataro Tsuruda. Produced 3 patterns: Hanamaki-bana, Kurofuda, and ["Kyo-fuda"](/en/hanafuda/patterns/hachihachibana). Manufactured "Teasobi Karuta" brand of hanafuda for Nintendo. Became "Dai Nippon Kankodo" (大日本観光堂) in 1946.|
 | Universal (ユニバーサル, *yunibāsaru*)|Drawstring purse "金"|Osaka|1914 (as Inoue Nanyo Bracelet Factory), 1918 (as Universal)|Closed in 1972|Initially started as a bracelet factory, but eventually ventured into the western playing card business. They also manufactured hanafuda and hana-trump. Nowadays their most widely known hanafuda product is *Gomuhana*, a cut-out hanafuda deck that was coated with rubber to make the cards slippery.|
 | Usui Nichigetsudo (臼井日月堂)|Angle "ヱ" (カネヱ *kanee*)|Kyoto|1853|Closed in 1927|Operated as a manufacturer of perfume oils and face powder. Manufactured "Kyoto Karuta" in 1920.|
-| Yamashiro Shōten (山城商店), a.k.a. Yamayo (山與)|Circle "十" (マル十 *maruto*)|Kyoto|Registered in 1901|Closed in 1989|"Yamayo" is a shortening of the founder's name, Yamashiro Yosaburō (山城與三郎).|
+| Yamashiro Shōten (山城商店), a.k.a. Yamayo (山與) or Yamashiroya (山城屋)|Circle "十" (マル十 *maruto*)|Kyoto|Registered in 1901|Closed in 1989|"Yamayo" is a shortening of the founder's name, Yamashiro Yosaburō (山城與三郎).|
 | Yanoman (やのまん)|none|Osaka.<br>Taito-ku, Tokyo.|1954|**Active**|Founded as a trading company. It sold mostly tin toys during its early years, but became well known for being the first company to produce Jigsaw puzzles in Japan, in 1973. It also produced various character hanafuda.|
 
 # Hwatu/Hanafuda Manufacturers in Korea
