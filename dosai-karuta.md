@@ -2,7 +2,7 @@
 title: Dōsai Karuta
 description: A proverb-matching karuta turned into a gambling game similar to Bingo.
 published: true
-date: 2027-01-01T17:23:15.393Z
+date: 2027-01-01T17:29:40.501Z
 tags: 
 editor: markdown
 dateCreated: 2022-11-06T08:58:08.883Z
@@ -47,11 +47,11 @@ UNDER CONSTRUCTION
 
 |No.|Kanji|Romaji|English|Torifuda<br>Illustration|Torifuda<br>Score|Meaning of Proverb|
 |:---|:---:|:---:|:---:|:---:|:---:|:---:|
-|1|**大仏の柱を**蟻がせせる|**Daibutsu no hashira o** ari ga seseru|An ant gnawing **on a pillar of Daibutsu**|The rectangular hole of the pillar in Todaiji Temple in Nara, Japan|4 mon|An incapable/powerless person sent to work on a great task, to no effect|
+|1|**大仏の柱を**蟻がせせる|**Daibutsu no hashira o** ari ga seseru|An ant gnawing **on a pillar of Daibutsu**|The rectangular hole of the pillar in Todaiji Temple in Nara, Japan|4 mon|A person attempting to do a task he is incapable of doing|
 |2|**朝日に**霜|**Asahi ni** shimo|Frost **in the morning sun**|A red sun with rays|12 mon|Something that disappears easily|
 |3|**弘法も**筆の誤り|**Kōbō mo** fude no ayamari|**Even Kōbō** slips his brush.|Two brushes, fat and thin|5 mon|Even highly-skilled people make mistakes.|
 |4|**抜かん太刀の**高名|**Nukan tachi no** kōmei|Fame **of the unsheathed sword**|A sword inside a sheath|5 mon|A person with great abilities but does not flaunt it gains the respect of others.|
-|5|**膝頭で**唐へ行く|**Hizagashira de** Tō e iku|Going to China **by crawling on your knees**|A mountain|8 mon|A task that is done very inefficiently seemingly doesn't progress.|
+|5|**膝頭で**唐へ行く|**Hizagashira de** Tō e iku|Going to China **by crawling on your knees**|A mountain|8 mon|Doing a task very inefficiently|
 |6|**得手に**帆をあぐる|**Ete ni** ho o aguru|Raising the sails **to your strength**|A sailboat|4 mon|Seizing the right opportunity to showcase one's strength/expertise|
 |7|**すっぽんと**お月様|**Suppon to** otsukisama|**A softshell turtle and** the Moon|Red moon with red clouds|5 mon|Two vastly different things, despite having a similarity with each other|
 |8|**二階から**目薬|**Nikai kara** megusuri|Eyedrops **from the 2nd floor**|A yellow circle hanging on a string, marked with two eyes and くすり (*kusuri*, 'medicine')|2 mon|An indirect and/or ineffective way of doing something|
