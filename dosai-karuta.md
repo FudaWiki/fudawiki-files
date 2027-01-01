@@ -2,7 +2,7 @@
 title: Dōsai Karuta
 description: A proverb-matching karuta turned into a gambling game similar to Bingo.
 published: true
-date: 2027-01-01T15:44:40.638Z
+date: 2027-01-01T15:45:43.296Z
 tags: 
 editor: markdown
 dateCreated: 2022-11-06T08:58:08.883Z
@@ -62,7 +62,7 @@ UNDER CONSTRUCTION
 |13|**闇に**鉄砲|**Yami ni** teppō|A gun **in the dark**|A close-up of the string of a matchlock rifle|15 mon|Doing something haphazardly|
 |14|**腐っても**鯛|**Kusattemo** tai|A sea bream, **even when rotten**|A red sea bream fish|8 mon|Something or someone that doesn’t lose value or respect even when aged or withered|
 |15|**人は一代**名は末代|**Hito wa ichidai** na wa matsudai|A person lives for a lifetime, but their name lasts forever|A samurai in full gear|5 mon|A person’s reputation persists even after their death.|
-|16|**大名の**火に配る|**Daimyō no** hi ni kubaru|Adding firewood to the fire **of the Daimyo (great lord)**|A man throwing a log of wood with his left hand|4 mon|-|
+|16|**大名の**火に配る|**Daimyō no** hi ni kubaru|Adding firewood to the fire **of the Daimyo (great lord)**|A man throwing a log of wood with his left hand|4 mon|Getting involved in something that is too large to control|
 |17|-|-|-|-|- mon|-|
 |18|-|-|-|-|- mon|-|
 |19|-|-|-|-|- mon|-|
