@@ -2,7 +2,7 @@
 title: Dōsai Karuta
 description: A proverb-matching karuta turned into a gambling game similar to Bingo.
 published: true
-date: 2027-01-01T17:20:31.574Z
+date: 2027-01-01T17:23:15.393Z
 tags: 
 editor: markdown
 dateCreated: 2022-11-06T08:58:08.883Z
@@ -13,7 +13,7 @@ dateCreated: 2022-11-06T08:58:08.883Z
 
 Dōsai Karuta [道才かるた or 道斎かるた] was a type of [Tatoe-awase Karuta](/en/tatoe-awase-karuta) (Proverb-matching [Karuta](/en/karuta)) in similar vein to [Iroha Karuta](/en/iroha). It was popular in the Kinki region of Japan from the late Edo period through the Meiji and Taisho eras, but has since fallen out of use and by the Showa era it has survived only in parts of Kyoto and Osaka.
 
-The name comes from the proverb, *kore ni kori yo dousaibo* [これに懲りよ道才坊, "Do learn a lesson this time, Dousaibo"].
+The name comes from the proverb, *kore ni kori yo Dōsaibo* [これに懲りよ道才坊, "Learn your lesson, Dōsaibo"].
 
 It was thought to be originally designed to be played by children as an educational game for teaching proverbs, but it was eventually used to play a bingo-style gambling game similar to [Mubeyama karuta](/en/uta-garuta/ogura-hyakunin-isshu/mubeyama-karuta).
 
