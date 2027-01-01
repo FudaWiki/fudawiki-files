@@ -2,7 +2,7 @@
 title: Dōsai Karuta
 description: A proverb-matching karuta turned into a gambling game similar to Bingo.
 published: true
-date: 2027-01-01T14:23:06.793Z
+date: 2027-01-01T15:44:40.638Z
 tags: 
 editor: markdown
 dateCreated: 2022-11-06T08:58:08.883Z
@@ -47,68 +47,68 @@ UNDER CONSTRUCTION
 
 |No.|Kanji|Romaji|English|Torifuda<br>Illustration|Torifuda<br>Score|Meaning of Proverb|
 |:---|:---:|:---:|:---:|:---:|:---:|:---:|
-|1|**大仏の柱を**蟻がせせる|**Daibutsu no hashira o** ari ga seseru|An ant gnawing **on a pillar of Daibutsu**|The rectangular hole of the pillar in Todaiji Temple in Nara, Japan|4 bun|An incapable/powerless person sent to work on a great task, to no effect|
-|2|**朝日に**霜|**Asahi ni** shimo|Frost **in the morning sun**|A red sun with rays|12 bun|Something that disappears easily|
-|3|**弘法も**筆の誤り|**Kōbō mo** fude no ayamari|**Even Kōbō** slips his brush.|Two brushes, fat and thin|5 bun|Even highly-skilled people make mistakes.|
-|4|**抜かん太刀の**高名|**Nukan tachi no** kōmei|Fame **of the unsheathed sword**|A sword inside a sheath|5 bun|A person with great abilities but does not flaunt it gains the respect of others.|
-|5|**膝頭で**唐へ行く|**Hizagashira de** Tō e iku|Going to China **by crawling on your knees**|A mountain|8 bun|A task that is done very inefficiently seemingly doesn't progress.|
-|6|**得手に**帆をあぐる|**Ete ni** ho o aguru|Raising the sails **to your strength**|A sailboat|4 bun|Seizing the right opportunity to showcase one's strength/expertise|
-|7|**すっぽんと**お月様|**Suppon to** otsukisama|**A softshell turtle and** the Moon|Red moon with red clouds|5 bun|Two vastly different things, despite having a similarity with each other|
-|8|**二階から**目薬|**Nikai kara** megusuri|Eyedrops **from the 2nd floor**|A yellow circle hanging on a string, marked with two eyes and くすり (*kusuri*, 'medicine')|2 bun|An indirect and/or ineffective way of doing something|
-|9|**仏の顔も**三度|**Hotoke no kao mo** sando|**Even Buddha’s face** is limited to 3 times|Golden face of Buddha.|5 bun|Even the most patient person will get mad after being wronged 3 times.|
-|10|**是に懲りよ**道才坊|**Kore ni kori yo** Dōsaibō|**Learn your lesson**, Dosaibo|A cheeky boy wiping his bald head with his right hand|20 bun|Learn from your mistake, and never repeat it again.|
-|11|**鰯の頭も**信心から|**Iwashi no atama mo** shinjin kara|**Even a sardine’s head** can be an object of faith.|A sardine’s head with red rays|2 bun|Even an insignificant object/ritual can become sacred if you believe.|
-|12|-|-|-|-|- bun|-|
-|13|-|-|-|-|- bun|-|
-|14|-|-|-|-|- bun|-|
-|15|-|-|-|-|- bun|-|
-|16|-|-|-|-|- bun|-|
-|17|-|-|-|-|- bun|-|
-|18|-|-|-|-|- bun|-|
-|19|-|-|-|-|- bun|-|
-|20|-|-|-|-|- bun|-|
-|21|-|-|-|-|- bun|-|
-|22|-|-|-|-|- bun|-|
-|23|-|-|-|-|- bun|-|
-|24|-|-|-|-|- bun|-|
-|25|-|-|-|-|- bun|-|
-|26|-|-|-|-|- bun|-|
-|27|-|-|-|-|- bun|-|
-|28|-|-|-|-|- bun|-|
-|29|-|-|-|-|- bun|-|
-|30|-|-|-|-|- bun|-|
-|31|-|-|-|-|- bun|-|
-|32|-|-|-|-|- bun|-|
-|33|-|-|-|-|- bun|-|
-|34|-|-|-|-|- bun|-|
-|35|-|-|-|-|- bun|-|
-|36|-|-|-|-|- bun|-|
-|37|-|-|-|-|- bun|-|
-|38|-|-|-|-|- bun|-|
-|39|-|-|-|-|- bun|-|
-|40|-|-|-|-|- bun|-|
-|41|-|-|-|-|- bun|-|
-|42|-|-|-|-|- bun|-|
-|43|-|-|-|-|- bun|-|
-|44|-|-|-|-|- bun|-|
-|45|-|-|-|-|- bun|-|
-|46|-|-|-|-|- bun|-|
-|47|-|-|-|-|- bun|-|
-|48|-|-|-|-|- bun|-|
-|49|-|-|-|-|- bun|-|
-|50|-|-|-|-|- bun|-|
-|51|-|-|-|-|- bun|-|
-|52|-|-|-|-|- bun|-|
-|53|-|-|-|-|- bun|-|
-|54|-|-|-|-|- bun|-|
-|55|-|-|-|-|- bun|-|
-|56|-|-|-|-|- bun|-|
-|57|-|-|-|-|- bun|-|
-|58|-|-|-|-|- bun|-|
-|59|-|-|-|-|- bun|-|
-|60|-|-|-|-|- bun|-|
-|61|-|-|-|-|- bun|-|
-|62|-|-|-|-|- bun|-|
+|1|**大仏の柱を**蟻がせせる|**Daibutsu no hashira o** ari ga seseru|An ant gnawing **on a pillar of Daibutsu**|The rectangular hole of the pillar in Todaiji Temple in Nara, Japan|4 mon|An incapable/powerless person sent to work on a great task, to no effect|
+|2|**朝日に**霜|**Asahi ni** shimo|Frost **in the morning sun**|A red sun with rays|12 mon|Something that disappears easily|
+|3|**弘法も**筆の誤り|**Kōbō mo** fude no ayamari|**Even Kōbō** slips his brush.|Two brushes, fat and thin|5 mon|Even highly-skilled people make mistakes.|
+|4|**抜かん太刀の**高名|**Nukan tachi no** kōmei|Fame **of the unsheathed sword**|A sword inside a sheath|5 mon|A person with great abilities but does not flaunt it gains the respect of others.|
+|5|**膝頭で**唐へ行く|**Hizagashira de** Tō e iku|Going to China **by crawling on your knees**|A mountain|8 mon|A task that is done very inefficiently seemingly doesn't progress.|
+|6|**得手に**帆をあぐる|**Ete ni** ho o aguru|Raising the sails **to your strength**|A sailboat|4 mon|Seizing the right opportunity to showcase one's strength/expertise|
+|7|**すっぽんと**お月様|**Suppon to** otsukisama|**A softshell turtle and** the Moon|Red moon with red clouds|5 mon|Two vastly different things, despite having a similarity with each other|
+|8|**二階から**目薬|**Nikai kara** megusuri|Eyedrops **from the 2nd floor**|A yellow circle hanging on a string, marked with two eyes and くすり (*kusuri*, 'medicine')|2 mon|An indirect and/or ineffective way of doing something|
+|9|**仏の顔も**三度|**Hotoke no kao mo** sando|**Even Buddha’s face** is limited to 3 times|Golden face of Buddha.|5 mon|Even the most patient person will get mad after being wronged 3 times.|
+|10|**是に懲りよ**道才坊|**Kore ni kori yo** Dōsaibō|**Learn your lesson**, Dosaibo|A cheeky boy wiping his bald head with his right hand|20 mon|Learn from your mistake, and never repeat it again.|
+|11|**鰯の頭も**信心から|**Iwashi no atama mo** shinjin kara|**Even a sardine’s head** can be an object of faith|A sardine’s head with red rays|2 mon|Even an insignificant object/ritual can become sacred if you believe.|
+|12|**餅は**餅屋|**Mochi wa** mochiya|**If you want mochi**, go the mochi store|A stack of colorful mochi with leaves|6 mon|An expertise should be entrusted to an expert.|
+|13|**闇に**鉄砲|**Yami ni** teppō|A gun **in the dark**|A close-up of the string of a matchlock rifle|15 mon|Doing something haphazardly|
+|14|**腐っても**鯛|**Kusattemo** tai|A sea bream, **even when rotten**|A red sea bream fish|8 mon|Something or someone that doesn’t lose value or respect even when aged or withered|
+|15|**人は一代**名は末代|**Hito wa ichidai** na wa matsudai|A person lives for a lifetime, but their name lasts forever|A samurai in full gear|5 mon|A person’s reputation persists even after their death.|
+|16|**大名の**火に配る|**Daimyō no** hi ni kubaru|Adding firewood to the fire **of the Daimyo (great lord)**|A man throwing a log of wood with his left hand|4 mon|-|
+|17|-|-|-|-|- mon|-|
+|18|-|-|-|-|- mon|-|
+|19|-|-|-|-|- mon|-|
+|20|-|-|-|-|- mon|-|
+|21|-|-|-|-|- mon|-|
+|22|-|-|-|-|- mon|-|
+|23|-|-|-|-|- mon|-|
+|24|-|-|-|-|- mon|-|
+|25|-|-|-|-|- mon|-|
+|26|-|-|-|-|- mon|-|
+|27|-|-|-|-|- mon|-|
+|28|-|-|-|-|- mon|-|
+|29|-|-|-|-|- mon|-|
+|30|-|-|-|-|- mon|-|
+|31|-|-|-|-|- mon|-|
+|32|-|-|-|-|- mon|-|
+|33|-|-|-|-|- mon|-|
+|34|-|-|-|-|- mon|-|
+|35|-|-|-|-|- mon|-|
+|36|-|-|-|-|- mon|-|
+|37|-|-|-|-|- mon|-|
+|38|-|-|-|-|- mon|-|
+|39|-|-|-|-|- mon|-|
+|40|-|-|-|-|- mon|-|
+|41|-|-|-|-|- mon|-|
+|42|-|-|-|-|- mon|-|
+|43|-|-|-|-|- mon|-|
+|44|-|-|-|-|- mon|-|
+|45|-|-|-|-|- mon|-|
+|46|-|-|-|-|- mon|-|
+|47|-|-|-|-|- mon|-|
+|48|-|-|-|-|- mon|-|
+|49|-|-|-|-|- mon|-|
+|50|-|-|-|-|- mon|-|
+|51|-|-|-|-|- mon|-|
+|52|-|-|-|-|- mon|-|
+|53|-|-|-|-|- mon|-|
+|54|-|-|-|-|- mon|-|
+|55|-|-|-|-|- mon|-|
+|56|-|-|-|-|- mon|-|
+|57|-|-|-|-|- mon|-|
+|58|-|-|-|-|- mon|-|
+|59|-|-|-|-|- mon|-|
+|60|-|-|-|-|- mon|-|
+|61|-|-|-|-|- mon|-|
+|62|-|-|-|-|- mon|-|
 
 # The Game
 ## Setup
